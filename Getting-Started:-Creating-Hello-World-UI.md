@@ -9,23 +9,46 @@ import snap.view.*;
 
 public class HelloWorld extends ViewOwner {
 
-/** Create UI here. */
-protected View createUI()  { return new Button("Hello World"); }
+    /** Create UI here. */
+    protected View createUI()  { return new Button("Hello World"); }
 
-/** Initial UI configuration. */
-protected void initUI()  { getUI().setName("MyButton"); }
+    /** Initial UI configuration. */
+    protected void initUI()  { getUI().setName("MyButton"); }
 
-/** Update UI after any user input. */
-protected void resetUI()  { }
+    /** Update UI after any user input. */
+    protected void resetUI()  { }
 
-/** Respond to UI. */
-protected void respondUI(ViewEvent anEvent)
-{
-    if(anEvent.equals("MyButton"))
-        System.out.println("Button was pressed");
+    /** Respond to UI. */
+    protected void respondUI(ViewEvent anEvent)
+    {
+        if(anEvent.equals("MyButton"))
+            System.out.println("Button was pressed");
+    }
+
+    /** Standard main. */
+    public static void main(String args[])  { new HelloWorld().setWindowVisible(true); }
+
 }
+```
 
-/** Standard main. */
-public static void main(String args[])  { new HelloWorld().setWindowVisible(true); }
+## The createUI() method
 
-}```
+In practice this method is rarely needed - most SnapKit UI is defined in UI files in the SnapBuilder
+application: [SnapBuilder](http://reportmill.com/snaptea/SnapBuilder)
+
+However, sometimes it can be useful to create the UI in code, or load base UI from a .snp file and wrap it
+in higher level UI.
+
+## The initUI() method
+
+The initUI method is useful to load initial values into UI views like ListView or TableView or enable additional
+events on UI for the ViewOwner to respond to (MousePress, MouseEnter).
+
+## The resetUI() method
+
+This method is called every time the user interacts with the UI (after respondUI()). It is used to update values
+in UI, usually with a call to setViewValue("MyTextField", newValue).
+
+## The respondUI() method
+
+This method is called every time the user interacts with the UI, like a button press, a textfield change or a ListView selection.
