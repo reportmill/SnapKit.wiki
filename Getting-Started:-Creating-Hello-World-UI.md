@@ -44,12 +44,24 @@ default. A '.snp' file is just an XML file with the UI description, like this:
 ```
 
 However, sometimes it can be useful to create the UI in code, or load base UI from a .snp file and wrap it
-in higher level UI.
+in higher level UI, like a TabView.
 
 ## The initUI() method
 
 The initUI method is useful to load initial values into UI views like ListView or TableView or enable additional
 events on UI for the ViewOwner to respond to (MousePress, MouseEnter).
+
+```java
+    protected void initUI()
+    {
+        ListView listView = getView("MyListView", ListView.class);
+        listView.setItems("Red", "Orange", "Yellow", "Green", "Blue", "Indigo", "Violet");
+
+        Label myLabel = getView("MyLabel", Label.class);
+        enableEvents(myLabel, MousePress);
+        myLabel.addEventHandler(e -> myLabel.setFill(Color.BLUE), MouseEnter);
+        myLabel.addEventHandler(e -> myLabel.setFill(null), MouseExit);
+    }
 
 ## The resetUI() method
 
