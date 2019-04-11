@@ -36,7 +36,12 @@ public class HelloWorld extends ViewOwner {
 In practice this method is rarely needed - most SnapKit UI is defined in UI files in the SnapBuilder
 application: [SnapBuilder](http://reportmill.com/snaptea/SnapBuilder). The default implementation of createUI() looks
 for a file named ClassName.snp in the same directory as the ClassName.java. If found, the UI is loaded and returned by
-default. A '.snp' file is just an XML file with the UI description, like this: <Button Title="Press Me" />.
+default. A '.snp' file is just an XML file with the UI description, like this:
+```xml
+    <RowView Padding="4,4,4,4">
+        <Button Name="MainButton" Title="Press Me" PrefWidth="80" PrefHeight="24" />
+    </RowView>
+```
 
 However, sometimes it can be useful to create the UI in code, or load base UI from a .snp file and wrap it
 in higher level UI.
