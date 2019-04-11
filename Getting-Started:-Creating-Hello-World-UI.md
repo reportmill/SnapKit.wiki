@@ -54,14 +54,17 @@ events on UI for the ViewOwner to respond to (MousePress, MouseEnter).
 ```java
     protected void initUI()
     {
+        // Configure ListView with color names
         ListView listView = getView("MyListView", ListView.class);
         listView.setItems("Red", "Orange", "Yellow", "Green", "Blue", "Indigo", "Violet");
 
+        // Configure Label to turn blue on mouse-over
         Label myLabel = getView("MyLabel", Label.class);
         enableEvents(myLabel, MousePress);
         myLabel.addEventHandler(e -> myLabel.setFill(Color.BLUE), MouseEnter);
         myLabel.addEventHandler(e -> myLabel.setFill(null), MouseExit);
     }
+```
 
 ## The resetUI() method
 
