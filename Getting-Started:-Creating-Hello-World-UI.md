@@ -56,7 +56,7 @@ events on UI for the ViewOwner to respond to (MousePress, MouseEnter).
     {
         // Configure ListView with color names
         ListView listView = getView("MyListView", ListView.class);
-        listView.setItems("Red", "Orange", "Yellow", "Green", "Blue", "Indigo", "Violet");
+        listView.setItems("Red", "Orange", "Yellow", "Green", "Blue", "Violet");
 
         // Configure Label to turn blue on mouse-over
         Label myLabel = getView("MyLabel", Label.class);
@@ -71,6 +71,28 @@ events on UI for the ViewOwner to respond to (MousePress, MouseEnter).
 This method is called every time the user interacts with the UI (after respondUI()). It is used to update values
 in UI, usually with a call to setViewValue("MyTextField", newValue).
 
+```java
+    protected void resetUI()
+    {
+        setViewValue("NameText", customer.getName());
+        setViewEnabled("SubmitButton, customer.getName()!=null);
+        setViewSelItem("ColorListView", customer.getFavoriteColor());
+    }
+```
+
 ## The respondUI() method
 
 This method is called every time the user interacts with the UI, like a button press, a textfield change or a ListView selection.
+
+```java
+    protected void respondUI(ViewEvent anEvent)
+    {
+        // Handle NameText change
+        if(anEvent.equals("NameText"))
+            customer.setName(anEvent.getStringValue());
+
+        // Handle SubmitButton
+        if(anEvenut.equals("SubmitButton"))
+            saveCustomerInfo(customer);
+    }
+```
