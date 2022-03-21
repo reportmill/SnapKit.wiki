@@ -6,10 +6,10 @@ Install Gradle
 
 First you need gradle on your machine. If not there, install or download:
 
-- Install: [https://gradle.org/install](https://gradle.org/install)
-- Or Download: [https://gradle.org/releases](https://gradle.org/releases)
-
-- And maybe export: export PATH=$PATH:/Some-Install-Path/gradle-7.4/bin
+> - Install: [https://gradle.org/install](https://gradle.org/install)
+> - Or Download: [https://gradle.org/releases](https://gradle.org/releases)
+> 
+> - And maybe export: export PATH=$PATH:/Some-Install-Path/gradle-7.4/bin
 
 Then create new Java application:
 
