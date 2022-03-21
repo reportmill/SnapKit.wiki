@@ -1,5 +1,65 @@
 # Getting Started: Creating a basic UI app
 
+## Create Gradle Project
+
+Install Gradle
+
+First you need gradle on your machine. If not there, install or download:
+
+    - Install: [https://gradle.org/install](https://gradle.org/install)
+    - Download: [https://gradle.org/releases](https://gradle.org/releases)
+
+Then create new Java application:
+
+```
+  prompt> mkdir HelloWorld
+  prompt> cd HelloWorld
+  prompt> gradle init
+    Select type of project to generate: (2) application
+    Select implementation language: (3) Java
+    Split functionality across multiple subprojects?: (1) no
+    Select build script DSL: (1) Groovy
+    Select test framework: (1) JUnit 4
+    Project name (default: HelloWorld): (return)
+    Source package (default: HelloWorld): (return)
+```
+
+Then edit app/build.gradle to include SnapKit repository and dependency:
+
+```
+repositories {
+  ...
+  maven { url 'https://jitpack.io' }
+}
+dependencies {
+  ...
+  implementation 'com.github.reportmill:SnapKit:master-SNAPSHOT'
+}
+```
+
+Then edit app/src/main/java/HelloWorld/App.java to look like this:
+
+```java
+package HelloWorld;
+import snap.view.*;
+
+public class App extends ViewOwner {
+    
+    public String getGreeting()  { return "Hello World"; }
+
+    public View createUI()  { return new Label("Hello World"); }
+
+    public static void main(String[] args) { new App().setWindowVisible(true); }
+}
+```
+
+Then build and run app:
+
+```
+    prompt> gradle build
+    prompt> gradle run
+```
+
 ## ViewOwner
 
 The top level object in a SnapKit application is usually a subclass of snap.view.ViewOwner. This class contains the following key methods for creating UI, initializing it, updating it from app data and responding to changes:
