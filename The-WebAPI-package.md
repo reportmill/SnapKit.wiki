@@ -1,16 +1,16 @@
-The SnapKit snap.webapi package is a set of WebAPI wrapper classes that are a Java bridge to the JavaScript Web APIs in the browser and on the desktop.
+The SnapKit [snap.webapi](https://github.com/reportmill/SnapKit/tree/master/src/snap/webapi) package is a set of WebAPI wrapper classes that are a Java bridge to the JavaScript Web APIs in the browser and on the desktop.
 
-## Going beyond Swing and JavaFX with Web APIs
+## Web APIs go beyond Swing and JavaFX
 
-Can Java get back in the UI game? The value proposition would have to be high and costs low. Let's assume the ideal
-modern Java UI framework includes these features:
+To get Java back in the UI game the value must be high and costs low. The ideal
+modern Java UI framework should include these features:
 
-    - Runs in the browser and on desktop
-    - Leverages the familiarity and ubiqity of browser programming paradigms
-    - Supports advanced features like modern graphics, audio, video, animation and 3D
-    - Is interoperable with most other end user technologies and services
-    - Leverages the skills most front-end developers have and want
-    - Doesn't require years of development and millions in funding
+    - Run in browser and desktop
+    - Leverage familiarity and ubiquity of browser programming
+    - Support modern graphics, audio, video, animation and 3D
+    - Interoperable with other end user technologies and services
+    - Leverage skills most front-end developers have and want
+    - Not require years of development and excessive funding
 
 If you accept any of that, then it follows that Java UI should fundamentally be built on Web API. There is no need to
 rewrite this vast functionality, Web APIs are readily available everywhere: in every browser and on the desktop via Chrome
