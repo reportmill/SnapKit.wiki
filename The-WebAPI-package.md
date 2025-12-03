@@ -1,6 +1,4 @@
-# The WebAPI package
-
-This package is a set of WebAPI wrapper classes that are a Java bridge to the JavaScript Web APIs in the browser and on the desktop.
+The SnapKit snap.webapi package is a set of WebAPI wrapper classes that are a Java bridge to the JavaScript Web APIs in the browser and on the desktop.
 
 ## Going beyond Swing and JavaFX with Web APIs
 
