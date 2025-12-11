@@ -38,9 +38,8 @@ runtime, [download jbang](https://www.jbang.dev/download/) and run SnapCode with
 
 <img width="480" height="300" alt="SnapCode_JxBrowser" src="https://github.com/user-attachments/assets/18447094-d328-4544-b6d2-bf07e2a7983a" />
 
-This uses the JxBrowser framework to easily interface with Chrome. There has only been about a week of development on this and our
-evaluation license runs out soon. But we hope to add polish and figure out a JxBrowser licensing solution once the project
-generates more interest.
+This uses the JxBrowser framework to easily interface with Chrome. [Edit: this link has been changed back to the conventional
+SnapCode (utilizing Swing), since our JxBrowser evaluation license ran out].
 
 ## How to use
 
