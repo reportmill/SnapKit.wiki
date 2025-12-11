@@ -21,15 +21,18 @@ To make Java UI development attractive again, Java must support deployment in th
 support more browser standards and paradigms. The ideal modern Java UI framework should include these features:
 
     - Run in browser and desktop
-    - Leverage familiarity and ubiquity of browser programming
     - Support modern graphics, audio, video, animation and 3D
-    - Interoperable with other end user technologies and services
+    - Interoperable with other web technologies and services
+    - Leverage familiarity and ubiquity of browser programming
     - Leverage skills most front-end developers have and want
     - Not require years of development and excessive funding
 
 If you accept any of that, then it follows that Java UI should fundamentally be built on WebAPI. There is no need to
-rewrite this vast functionality, WebAPIs are readily available everywhere: in every browser and on the desktop via Chrome
-packaging. Web APIs are the new "AWT" - and Java doesn't have to play an impossible game of catch up.
+rewrite this vast functionality, WebAPIs are readily available everywhere: in every browser and on the desktop via [Chrome
+packaging](https://github.com/chromiumembedded/java-cef). Web APIs are the new "AWT" - and Java doesn't have to play an
+impossible game of catch up.
+
+## WebAPIs on the desktop
 
 And to see a preliminary demo of SnapCode running on the desktop and using Chrome as the windowing, rendering and
 runtime, [download jbang](https://www.jbang.dev/download/) and run SnapCode with this simple command:
