@@ -1,7 +1,9 @@
 The SnapKit **[WebAPI](https://github.com/reportmill/SnapKit/tree/master/src/snap/webapi)** package provides a
 set of WebAPI wrapper classes that are a bridge to the browser WebAPIs. This allows Java developers to directly manipulate
 the DOM when running in the browser. SnapKit, as full UI toolkit like Swing/JavaFX, uses this package in the browser to get
-native graphics acceleration, WebGL 3D rendering, system clipboard/drag-and-drop and more. Here are some demos of Java WebAPI live,
+native graphics acceleration, WebGL 3D rendering, system clipboard/drag-and-drop and more.
+
+Here are some demos of Java WebAPI live,
 in a Java browser IDE [(SnapCode)](https://reportmill.com/SnapCode) that is itself running on WebAPI:
 
 <a href="https://reportmill.com/SnapCode/app/#sample:DOMTests.zip" align="center">
