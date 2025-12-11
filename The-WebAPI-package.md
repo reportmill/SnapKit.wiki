@@ -15,10 +15,10 @@ in a Java browser IDE [(SnapCode)](https://reportmill.com/SnapCode) that is itse
 
 Java UI development is disappearing. Both Swing and JavaFX still have attractive development models, but deployment is mostly
 limited to the desktop. Increasingly, platform vendors and users are less enthusiastic about installing desktop applications unless
-the benefit is overwhelming.
+the benefits are overwhelming.
 
 To make Java UI development attractive again, Java must support deployment in the browser, support integration with the browser and
-support most browser standards and paradigms. The ideal modern Java UI framework should include these features:
+support more browser standards and paradigms. The ideal modern Java UI framework should include these features:
 
     - Run in browser and desktop
     - Leverage familiarity and ubiquity of browser programming
@@ -34,7 +34,7 @@ packaging. Web APIs are the new "AWT" - and Java doesn't have to play an impossi
 And to see a preliminary demo of SnapCode running on the desktop and using Chrome as the windowing, rendering and
 runtime, [download jbang](https://www.jbang.dev/download/) and run SnapCode with this simple command:
 
-- Desktop app: ```jbang snapcodejx@reportmill```
+- Desktop app: ```jbang snapcode@reportmill```
 
 <img width="480" height="300" alt="SnapCode_JxBrowser" src="https://github.com/user-attachments/assets/18447094-d328-4544-b6d2-bf07e2a7983a" />
 
