@@ -4,7 +4,7 @@ This allows Java developers to directly manipulate the DOM when running in the b
 Swing/JavaFX, uses this package in the browser to get native graphics acceleration, WebGL 3D rendering, system
 clipboard/drag-and-drop and more.
 
-Here are some demos of Java **[WebAPI](https://github.com/reportmill/SnapKit/tree/master/src/snap/webapi)** running live in a Java browser IDE [(SnapCode)](https://reportmill.com/SnapCode) that is itself running on WebAPI:
+Here are some demos of **[Java WebAPI programming](https://github.com/reportmill/SnapKit/tree/master/src/snap/webapi)**, running live in a Java browser IDE **[(SnapCode)](https://reportmill.com/SnapCode)** that is itself running on WebAPI:
 
 <a href="https://reportmill.com/SnapCode/app/#sample:DOMTests.zip" align="center">
 <img width="285" height="240" alt="DomSamples" src="https://github.com/user-attachments/assets/3b8b1790-7b6d-4039-9479-42dad2d33bef" />
