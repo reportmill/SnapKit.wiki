@@ -39,7 +39,10 @@ runtime, [download jbang](https://www.jbang.dev/download/) and run SnapCode with
 
 - Desktop app: ```jbang snapcode@reportmill```
 
+<a href="https://github.com/user-attachments/assets/18447094-d328-4544-b6d2-bf07e2a7983a" align="center">
 <img width="480" height="300" alt="SnapCode_JxBrowser" src="https://github.com/user-attachments/assets/18447094-d328-4544-b6d2-bf07e2a7983a" />
+<p>SnapCode running in Chrome on the Desktop</p>
+</a>
 
 This uses the JxBrowser framework to easily interface with Chrome. [Edit: this link has been changed back to the conventional
 SnapCode (utilizing Swing), since our JxBrowser evaluation license ran out].
