@@ -19,9 +19,7 @@ Then create new Java application:
   prompt> gradle init
     Select type of project to generate: (2) application
     Select implementation language: (3) Java
-    Split functionality across multiple subprojects?: (1) no
     Select build script DSL: (1) Groovy
-    Select test framework: (1) JUnit 4
     Project name (default: HelloWorld): (return)
     Source package (default: HelloWorld): (return)
 ```
@@ -30,11 +28,9 @@ Then edit app/build.gradle to include SnapKit repository and dependency:
 
 ```
 repositories {
-  ...
   maven { url 'https://jitpack.io' }
 }
 dependencies {
-  ...
   implementation 'com.github.reportmill:SnapKit:master-SNAPSHOT'
 }
 ```
@@ -47,9 +43,7 @@ import snap.view.*;
 
 public class App extends ViewOwner {
     
-    public String getGreeting()  { return "Hello World"; }
-
-    public View createUI()  { return new Label("Hello World"); }
+    public View createUI()  { return new Label("Hello, SnapKit!"); }
 
     public static void main(String[] args) { new App().setWindowVisible(true); }
 }
@@ -122,7 +116,6 @@ events on UI for the ViewOwner to respond to (MousePress, MouseEnter).
 
         // Configure Label to turn blue on mouse-over
         Label myLabel = getView("MyLabel", Label.class);
-        enableEvents(myLabel, MousePress);
         myLabel.addEventHandler(e -> myLabel.setFill(Color.BLUE), MouseEnter);
         myLabel.addEventHandler(e -> myLabel.setFill(null), MouseExit);
     }
@@ -137,8 +130,7 @@ in UI, usually with a call to setViewValue("MyTextField", newValue).
     protected void resetUI()
     {
         setViewValue("NameText", customer.getName());
-        setViewEnabled("SubmitButton, customer.getName()!=null);
-        setViewSelItem("ColorListView", customer.getFavoriteColor());
+        setViewEnabled("SubmitButton, customer.getName() != null);
     }
 ```
 
@@ -149,12 +141,13 @@ This method is called every time the user interacts with the UI, like a button p
 ```java
     protected void respondUI(ViewEvent anEvent)
     {
-        // Handle NameText change
-        if(anEvent.equals("NameText"))
-            customer.setName(anEvent.getStringValue());
+        switch (anEvent.getName()) {
 
-        // Handle SubmitButton
-        if(anEvenut.equals("SubmitButton"))
-            saveCustomerInfo(customer);
+            // Handle NameText
+            case "NameText" -> customer.setName(anEvent.getStringValue());
+
+            // Handle SubmitButton
+            case "SubmitButton") -> saveCustomerInfo(customer);
+        }
     }
 ```
