@@ -8,14 +8,11 @@ First you need gradle on your machine. If not there, install or download:
 
   > - Install: [https://gradle.org/install](https://gradle.org/install)
   > - Or Download: [https://gradle.org/releases](https://gradle.org/releases)
-  > 
-  > - And maybe export: export PATH=$PATH:/Some-Install-Path/gradle-7.4/bin
 
 Then create new Java application:
 
 ```
-  prompt> mkdir HelloWorld
-  prompt> cd HelloWorld
+  prompt> mkdir HelloWorld; cd HelloWorld
   prompt> gradle init
     Select type of project to generate: (2) application
     Select implementation language: (3) Java
@@ -66,10 +63,16 @@ import snap.view.*;
 public class HelloWorld extends ViewOwner {
 
     /** Create UI here. */
-    protected View createUI()  { return new Button("Hello World"); }
+    protected View createUI()
+    {
+        Button button = new Button("Hello World");
+        button.setName("MyButton");
+        button.setStyleString("Margin: 20; Padding: 20; Font: Arial Bold 40");
+        return button;
+    }
 
     /** Initial UI configuration. */
-    protected void initUI()  { getUI().setName("MyButton"); }
+    protected void initUI()  { }
 
     /** Update UI after any user input. */
     protected void resetUI()  { }
