@@ -38,11 +38,11 @@ Then edit app/src/main/java/HelloWorld/App.java to look like this:
 package HelloWorld;
 import snap.view.*;
 
-public class App extends ViewOwner {
+public class HelloWorld extends ViewOwner {
     
     public View createUI()  { return new Label("Hello, SnapKit!"); }
 
-    public static void main(String[] args) { new App().setWindowVisible(true); }
+    public static void main(String[] args) { new HelloWorld().setWindowVisible(true); }
 }
 ```
 
@@ -100,6 +100,17 @@ default. A '.snp' file is just an XML file with the UI description, like this:
     <RowView Padding="4,4,4,4">
         <Button Name="MainButton" Title="Press Me" PrefWidth="80" PrefHeight="24" />
     </RowView>
+```
+
+Optionally, you can include the UI description inline:
+
+```
+    protected void createUI()
+    {
+        return UILoader.loadViewForString("""
+            <Button Name="MainButton" Margin="4" Padding="4" Font="Arail Bold 20" Title="Press Me" />
+            """);
+    }
 ```
 
 However, sometimes it can be useful to create the UI in code, or load base UI from a .snp file and wrap it
