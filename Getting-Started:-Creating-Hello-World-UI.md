@@ -6,8 +6,8 @@ Install Gradle
 
 First you need gradle on your machine. If not there, install or download:
 
-  > - Install: [https://gradle.org/install](https://gradle.org/install)
-  > - Or Download: [https://gradle.org/releases](https://gradle.org/releases)
+  > - Install: https://gradle.org/install
+  > - Or Download: https://gradle.org/releases
 
 Then create new Java application:
 
@@ -38,7 +38,7 @@ Then edit app/src/main/java/HelloWorld/App.java to look like this:
 package HelloWorld;
 import snap.view.*;
 
-public class HelloWorld extends ViewOwner {
+public class HelloWorld extends ViewController {
     
     public View createUI()  { return new Label("Hello, SnapKit!"); }
 
@@ -53,14 +53,14 @@ Then build and run app:
     prompt> gradle run
 ```
 
-## ViewOwner
+## ViewController
 
-The top level object in a SnapKit application is usually a subclass of snap.view.ViewOwner. This class contains the following key methods for creating UI, initializing it, updating it from app data and responding to changes:
+The top level object in a SnapKit application is usually a subclass of snap.view.ViewController. This class contains the following key methods for creating UI, initializing it, updating it from app data and responding to changes:
 
 ```java
 import snap.view.*;
 
-public class HelloWorld extends ViewOwner {
+public class HelloWorld extends ViewController {
 
     /** Create UI here. */
     protected View createUI()
@@ -119,7 +119,7 @@ in higher level UI, like a TabView.
 ## The initUI() method
 
 The initUI method is useful to load initial values into UI views like ListView or TableView or enable additional
-events on UI for the ViewOwner to respond to (MousePress, MouseEnter).
+events on UI for the ViewController to respond to (MousePress, MouseEnter).
 
 ```java
     protected void initUI()
